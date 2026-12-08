@@ -60,3 +60,7 @@ Tests: (21CPS, 105 Clicks in 5 ) ( most of games recieves less than 10CPS )
 
 So i hope you enjoyed this beginning project of mine.
  UndrDsk0M
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
